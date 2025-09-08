@@ -1,5 +1,5 @@
-#ifndef STANDARD_LIST_X_0
-#define STANDARD_LIST_X_0
+#ifndef STANDARD_LIST_X_1_0_0
+#define STANDARD_LIST_X_1_0_0
 
 #include <stddef.h>
 
@@ -49,4 +49,4 @@ void ListFind(struct List *list, void *item, size_t *ret);
 // Returns (size_t)-1 if not found.
 void ListFindWithComparator(struct List *list, void *item, ListComparator comparator, size_t *ret);
 
-#endif // STANDARD_LIST_X_0
+#endif // STANDARD_LIST_X_1_0_0
